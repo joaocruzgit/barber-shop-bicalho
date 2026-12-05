@@ -80,6 +80,9 @@ footer.site{padding:26px 0 90px;font-size:.85rem;color:var(--muted);text-align:c
 .float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .float svg{width:32px;height:32px;fill:#fff}
 .swipe{display:none;font-size:.8rem;color:var(--muted);margin-top:10px}
+.price{display:block;font-family:var(--head-font);font-size:1.2rem;color:var(--accent);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:30px;font-size:.88rem}
 @media (max-width:760px){
   .topbar nav{display:none}
   .local{grid-template-columns:1fr}
@@ -105,6 +108,7 @@ footer.site{padding:26px 0 90px;font-size:.85rem;color:var(--muted);text-align:c
 h2::after{content:"";display:block;width:56px;height:2px;background:var(--accent);margin-top:14px}
 .final h2::after{margin:14px auto 0;background:var(--band-text)}
 .final .btn-main{background:#16110e;color:#d4a64a}
+.t-classica .services{grid-template-columns:1fr 1fr}.t-classica .service{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0}.t-classica .service span{font-style:italic}
 </style>
 </head>
 <body class="t-classica">
@@ -129,6 +133,7 @@ h2::after{content:"";display:block;width:56px;height:2px;background:var(--accent
   <h2>Nossos serviços</h2>
   <p class="lead">Valores e horários disponíveis direto pelo WhatsApp.</p>
   <div class="services"><a class="service" href="https://wa.me/5511963910131?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Barber%20Shop%20Bicalho%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Corte de cabelo</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511963910131?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Barber%20Shop%20Bicalho%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Barba</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511963910131?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Barber%20Shop%20Bicalho%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Corte + barba</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511963910131?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Barber%20Shop%20Bicalho%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Sobrancelha</h3><span>Consulte o valor ›</span></a></div>
+  
 </div></section>
 
 
@@ -146,6 +151,8 @@ h2::after{content:"";display:block;width:56px;height:2px;background:var(--accent
     <article class="review"><span class="stars" aria-label="4 de 5 estrelas">★★★★<span class="off">★</span></span><p>“Atendimento top, recomendo.”</p><footer><span class="avatar">S</span>Sidivani</footer></article>
   
     <article class="review"><span class="stars" aria-label="4 de 5 estrelas">★★★★<span class="off">★</span></span><p>“Recepção muito boa.”</p><footer><span class="avatar">T</span>TomGal</footer></article>
+  
+    <article class="review"><span class="stars" aria-label="5 de 5 estrelas">★★★★★<span class="off"></span></span><p>“Ótima!!”</p><footer><span class="avatar">R</span>Rodrigo</footer></article>
   </div>
   <span class="swipe">← deslize para ver mais →</span>
   
